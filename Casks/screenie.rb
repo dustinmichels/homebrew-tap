@@ -1,6 +1,6 @@
 cask "screenie" do
-  version "0.1.3"
-  sha256 "4e0915c922bf4a92df61b4f05ad6970ee373ecb36e11b7ec19a9779551608abb"
+  version "0.1.4"
+  sha256 "e13eb3b2454b1a97f7002e963a2c56c62bdaafd4c88dcf59c700cedb0b38eef1"
 
   url "https://github.com/dustinmichels/screenie/releases/download/v#{version}/Screenie.dmg"
   name "Screenie"
