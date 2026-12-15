@@ -1,6 +1,6 @@
 cask "peanut-writer" do
-  version "0.1.5"
-  sha256 "9a33037317c51d19dce7fd5fdb970ac8f82033c1f926e9b197a4ce4b6dce1fad"
+  version "0.1.6"
+  sha256 "89dad7b378acd4f01123785c19b0bb2391c75b22e17edf9c9e47fcbef18d770d"
 
   url "https://github.com/dustinmichels/peanut-writer/releases/download/v#{version}/Peanut-Writer.dmg"
   name "Peanut Writer"
