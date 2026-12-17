@@ -1,6 +1,6 @@
 cask "resume-builder" do
-  version "0.1.1"
-  sha256 "ef1c664aa3f35de7dd453e1a81f759edb1fe6bc18173f4395478f5df03baa9e5"
+  version "0.1.2"
+  sha256 "6fc267ab028ecd3ce9e3dab833e8ecc6279f59f68d7990d143769fcd9561b04a"
 
   url "https://github.com/dustinmichels/resume-builder/releases/download/v#{version}/Resume-Builder.dmg"
   name "Resume Builder"
