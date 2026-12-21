@@ -1,6 +1,6 @@
 cask "peanut-writer" do
-  version "0.1.9"
-  sha256 "f42f99833b68fcaba17093f951aca45b46e42b80c3e1e1fa1796f3c073fe7521"
+  version "0.2.0"
+  sha256 "91ff70628abfacd9fff81cf4b96527992028f096282df86b2eb71e08f63d1bfd"
 
   url "https://github.com/dustinmichels/peanut-writer/releases/download/v#{version}/Peanut-Writer.dmg"
   name "Peanut Writer"
@@ -13,14 +13,18 @@ cask "peanut-writer" do
   end
 
   auto_updates true
-  depends_on macos: :ventura
+  depends_on macos: ">= :ventura"
 
   app "Peanut Writer.app"
+  binary "#{appdir}/Peanut Writer.app/Contents/MacOS/pw"
 
   uninstall quit: "com.dustinmichels.peanutwriter"
 
   zap trash: [
     "~/Library/Application Support/Peanut Writer",
+    "~/Library/Application Support/Peanut Writer GPUI",
+    "~/Library/Caches/Peanut Writer",
+    "~/Library/Caches/Peanut Writer GPUI",
     "~/Library/Caches/com.dustinmichels.peanutwriter",
     "~/Library/WebKit/com.dustinmichels.peanutwriter",
   ]
